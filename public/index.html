@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, interactive-widget=resizes-content">
+<meta name="theme-color" content="#000080">
+<title>hellohuman</title>
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="/style.css">
+</head>
+<body>
+<div id="page">
+  <div id="window">
+    <header>
+      <h1>hellohuman</h1>
+      <span id="online"></span>
+    </header>
+    <div id="log" role="log" aria-label="Chat" hidden></div>
+    <div id="door">
+      <div id="panel">
+        <p id="note" role="status">Talk to a stranger.</p>
+        <button type="button" id="go" class="go" autofocus>Start</button>
+      </div>
+    </div>
+    <div id="status" role="status"></div>
+    <form id="form" autocomplete="off">
+      <button type="button" id="action" disabled>Next</button>
+      <input id="text" type="text" dir="auto" aria-label="Message" maxlength="1000" enterkeyhint="send" disabled>
+      <button type="submit" id="send" disabled>Send</button>
+    </form>
+  </div>
+</div>
+<script src="/chat.js"></script>
+</body>
+</html>

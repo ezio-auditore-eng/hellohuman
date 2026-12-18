@@ -1,0 +1,17 @@
+{
+  "name": "hellohuman",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "engines": {
+    "node": "22.x"
+  },
+  "dependencies": {
+    "countries-and-timezones": "^3.11.0",
+    "geoip-country": "^5.0.202612161017",
+    "ws": "^8.23.3"
+  }
+}
